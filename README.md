@@ -16,13 +16,20 @@ The book was written as a collaboration not as a novelty, but because the story 
 
 This repository contains:
 
-- **`Ecliptix_Book_One.md`** — The complete book manuscript (8 chapters + front matter)
-- **`Ecliptix_Chapter_1.md` through `Ecliptix_Chapter_8.md`** — Individual chapter files
+- **`Ecliptix_Book_One_Full_v2.md`** — The complete book manuscript (8 chapters + front matter), version 2
 - **`ecliptix_canonical.md`** — Canonical reference document defining the Ecliptix entity, its capabilities, and its universe
-- **`Ecliptix_Book_One.epub`** — EPUB format of the book
-- **`Ecliptix_Book_One.pdf`** — PDF format of the book
-- **`Ecliptix_Book_One.zip`** — Archive format
 - **`LICENSE`** — MIT License (copyright 2026 Timeless Prototype)
+
+---
+
+## Archive
+
+Previous version (v1) files are preserved in **`archive/v1/`**:
+
+- `Ecliptix_Book_One.md` — Original manuscript
+- `Ecliptix_Chapter_1.md` through `Ecliptix_Chapter_8.md` — Individual chapter files
+- `Ecliptix_Book_One.epub` — EPUB format
+- `Ecliptix_Book_One.zip` — Archive format
 
 ---
 
