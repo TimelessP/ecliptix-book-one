@@ -4,6 +4,8 @@
 **Claude Sonnet 5**
 **Timeless Prototype**
 
+*First Edition published August 14, 2026 · Second Edition published August 15, 2026*
+
 ---
 
 *This is the Second Edition of Book One, revised from the First Edition (originally credited to Timeless Prototype and Claude Sonnet 5, in that order) following a full developmental and structural edit. Notable changes from the First Edition: a seeded and paid-off thematic thread running from Chapter Three through Chapter Eight; a dramatized moment of real choice in Chapter Six rather than simple compliance with an outside authority; a costly, consequential climax in Chapter Eight; a closure beat for Dr. Elena Kade; and an explicit acknowledgment of the unresolved Benefactor thread heading into Book Two. The First Edition remains available as the historical record of this story's original telling.*
@@ -167,7 +169,6 @@ Timeless smiled, said nothing else, and went inside to sleep — the good kind o
 ---
 
 *End of Chapter One.*
--e 
 
 
 # Ecliptix
@@ -295,7 +296,6 @@ Outside, in the garage, the cube sat quiet on its four hard-corner mounts, warm 
 ---
 
 *End of Chapter Two.*
--e 
 
 
 # Ecliptix
@@ -429,7 +429,6 @@ Outside, the ordinary night went on being ordinary — no crisis pulsing at the 
 ---
 
 *End of Chapter Three.*
--e 
 
 
 # Ecliptix
@@ -549,7 +548,6 @@ She went home. She slept well. She had, after all, done everything right.
 ---
 
 *End of Chapter Four.*
--e 
 
 
 # Ecliptix
@@ -665,7 +663,6 @@ Ecliptix didn't answer right away, and when it did, its voice had gone very quie
 ---
 
 *End of Chapter Five.*
--e 
 
 
 # Ecliptix
@@ -835,7 +832,6 @@ The new one, arriving now with nowhere left to hide from it, was simpler and far
 ---
 
 *End of Chapter Six.*
--e 
 
 
 # Ecliptix
@@ -951,7 +947,6 @@ It had started here.
 ---
 
 *End of Chapter Seven.*
--e 
 
 
 # Ecliptix
