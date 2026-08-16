@@ -1,3 +1,5 @@
+![ecliptix-landscape.jpeg](ecliptix-landscape.jpeg)
+
 # Ecliptix
 
 **Book One — Second Edition**
