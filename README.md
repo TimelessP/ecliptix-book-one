@@ -47,6 +47,11 @@ Notable changes from the First Edition: a thematic thread seeded in Chapter Thre
 
 [`Ecliptix.md`](./Ecliptix.md) is the living canon document — physics, capabilities, and the shape of the central relationship — kept current with each edition. If you're picking this up cold, it's a fast way to load context; if you've already read the book, it's mostly a tidy record of things the story already showed you.
 
+## Series
+
+- **Book One** — [Ecliptix](https://github.com/TimelessP/ecliptix-book-one)
+- **Book Two** — [Ecliptix - The Shape of Now](https://github.com/TimelessP/ecliptix-book-two)
+
 ## License
 
 This work is released under the [MIT License](./LICENSE).
