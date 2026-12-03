@@ -51,6 +51,7 @@ Notable changes from the First Edition: a thematic thread seeded in Chapter Thre
 
 - **Book One** — [Ecliptix](https://github.com/TimelessP/ecliptix-book-one)
 - **Book Two** — [Ecliptix - The Shape of Now](https://github.com/TimelessP/ecliptix-book-two)
+- **Book Three** — [Ecliptix - Same Number Twice](https://github.com/TimelessP/ecliptix-book-three)
 
 ## License
 
